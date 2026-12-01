@@ -6,7 +6,7 @@ architekturou je [Lhůtník](https://github.com/n-yachts/lhutnik) – při nejas
 
 - Web: https://n-yachts.github.io/nakupnik/ (GitHub Pages z `main`), nápověda `help.html`
 - Jazyk rozhraní, nápovědy i dokumentace: **čeština**
-- Pracovní kopie u uživatele: `C:\Users\jnovacek\source\repos\nakupnik` (Windows)
+- Pracovní kopie u uživatele: `jnSmallApp\nakupnik\` ve složce s repozitáři (Windows)
 
 ---
 
